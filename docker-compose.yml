@@ -1,0 +1,9 @@
+services:
+  aws-cli:
+    build:
+      context: bin/aws
+    restart: always
+    container_name: docker-aws-cli
+    volumes:
+      - ~/.aws:/root/.aws
+      - ./:/workspace
